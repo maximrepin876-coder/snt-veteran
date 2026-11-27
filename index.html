@@ -1,0 +1,643 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>СНТ «Ветеран» — Тамбовский район, п. Совхоза Комсомолец | Официальный сайт</title>
+<meta name="description" content="Официальный сайт СНТ «Ветеран» в Тамбовском районе. Новости, документы, взносы, собрания, правление и контакты. Председатель — Кочетов Алексей Герасимович.">
+<style>
+:root{
+  --green-900:#1b4332;
+  --green-800:#2d6a4f;
+  --green-700:#40916c;
+  --green-500:#52b788;
+  --green-300:#95d5b2;
+  --green-100:#d8f3dc;
+  --cream:#fffdf5;
+  --cream-2:#fefae0;
+  --sand:#f4f1de;
+  --amber:#e9c46a;
+  --terracotta:#e76f51;
+  --brown:#7f5539;
+  --text:#2b2b2b;
+  --muted:#6b7280;
+  --line:#e5e7eb;
+  --radius:20px;
+  --shadow:0 10px 30px rgba(27,67,50,.12);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;background:var(--cream);color:var(--text);line-height:1.6}
+h1,h2,h3,.serif{font-family:Georgia,'Times New Roman',serif}
+a{color:inherit;text-decoration:none}
+img,svg{max-width:100%;display:block}
+.container{width:min(1180px,92%);margin:0 auto}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 24px;border-radius:999px;font-weight:700;border:2px solid transparent;cursor:pointer;transition:.25s;font-size:15px}
+.btn-primary{background:var(--green-800);color:#fff}
+.btn-primary:hover{background:var(--green-900);transform:translateY(-1px)}
+.btn-outline{background:#fff;border-color:var(--green-800);color:var(--green-800)}
+.btn-outline:hover{background:var(--green-100)}
+.btn-amber{background:var(--amber);color:#3d2e00}
+.btn-amber:hover{filter:brightness(.95)}
+.tag{display:inline-block;background:var(--green-100);color:var(--green-900);padding:6px 14px;border-radius:999px;font-size:13px;font-weight:700;letter-spacing:.02em}
+/* Header */
+.topbar{background:var(--green-900);color:#d8f3dc;font-size:13px;padding:8px 0}
+.topbar .container{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.topbar a{color:#fff;text-decoration:underline}
+header{position:sticky;top:0;z-index:50;background:rgba(255,253,245,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:14px 0}
+.logo{display:flex;align-items:center;gap:12px}
+.logo-badge{width:52px;height:52px;border-radius:16px;background:linear-gradient(135deg,var(--green-700),var(--green-900));display:grid;place-items:center;color:#fff;font-size:26px;flex-shrink:0}
+.logo-text strong{display:block;font-family:Georgia,serif;font-size:22px;line-height:1;color:var(--green-900)}
+.logo-text span{font-size:12px;color:var(--muted);letter-spacing:.04em;text-transform:uppercase}
+.menu{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.menu a{padding:9px 13px;border-radius:999px;font-weight:600;font-size:14px}
+.menu a:hover{background:var(--green-100);color:var(--green-900)}
+.menu a.active{background:var(--green-800);color:#fff}
+.burger{display:none;width:44px;height:44px;border-radius:12px;border:1px solid var(--line);background:#fff;font-size:22px;cursor:pointer}
+/* Hero */
+.hero{position:relative;overflow:hidden;background:linear-gradient(180deg,#eaf7ee 0%,var(--cream) 100%)}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:36px;align-items:center;padding:52px 0 64px}
+.hero h1{font-size:clamp(36px,5vw,58px);line-height:1.05;color:var(--green-900);margin:16px 0 16px}
+.hero h1 em{color:var(--green-700);font-style:normal;position:relative}
+.hero p.lead{font-size:18px;color:#4b5563;max-width:560px}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.hero-meta{display:flex;gap:18px;flex-wrap:wrap;margin-top:28px}
+.hero-meta div{background:#fff;border:1px solid var(--line);border-radius:16px;padding:12px 16px;min-width:140px}
+.hero-meta b{display:block;font-size:22px;color:var(--green-900)}
+.hero-meta span{font-size:13px;color:var(--muted)}
+.hero-art{background:#fff;border:1px solid var(--line);border-radius:28px;padding:18px;box-shadow:var(--shadow)}
+.hero-art .scene{border-radius:20px;overflow:hidden;background:linear-gradient(180deg,#b7e4c7,#fff8e7)}
+.hero-caption{display:flex;justify-content:space-between;gap:12px;padding:14px 6px 4px;font-size:14px;color:var(--muted)}
+/* Sections */
+section{padding:72px 0}
+.section-head{max-width:760px;margin-bottom:34px}
+.section-head h2{font-size:clamp(28px,3.5vw,40px);color:var(--green-900);margin:12px 0 10px}
+.section-head p{color:var(--muted);font-size:17px}
+.grid-2{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px;box-shadow:0 4px 16px rgba(0,0,0,.04)}
+.card h3{color:var(--green-900);margin-bottom:8px;font-size:20px}
+.card p{color:#4b5563;font-size:15px}
+.icon{width:48px;height:48px;border-radius:14px;background:var(--green-100);display:grid;place-items:center;font-size:24px;margin-bottom:14px}
+.stat{background:var(--green-900);color:#fff;border-radius:var(--radius);padding:26px;text-align:center}
+.stat b{display:block;font-size:36px;font-family:Georgia,serif}
+.stat span{opacity:.85;font-size:14px}
+.about-list{list-style:none;display:grid;gap:12px;margin-top:18px}
+.about-list li{display:flex;gap:12px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.about-list li::before{content:"✓";width:28px;height:28px;border-radius:50%;background:var(--green-100);color:var(--green-900);display:grid;place-items:center;font-weight:800;flex-shrink:0}
+/* News */
+.news-card{display:flex;flex-direction:column}
+.news-date{font-size:13px;color:var(--muted);font-weight:700;text-transform:uppercase;letter-spacing:.05em}
+.news-card h3{margin:8px 0}
+.badge{display:inline-block;padding:4px 10px;border-radius:999px;font-size:12px;font-weight:800}
+.badge-green{background:var(--green-100);color:var(--green-900)}
+.badge-amber{background:#fef3c7;color:#92400e}
+.badge-red{background:#fee2e2;color:#991b1b}
+/* Board */
+.person{text-align:center}
+.avatar{width:96px;height:96px;border-radius:50%;margin:0 auto 14px;display:grid;place-items:center;font-size:36px;background:linear-gradient(135deg,var(--green-300),var(--green-700));color:#fff;border:4px solid var(--green-100)}
+.person .role{color:var(--green-700);font-weight:800;font-size:13px;text-transform:uppercase;letter-spacing:.06em}
+/* Documents */
+.doc{display:flex;justify-content:space-between;gap:16px;align-items:center;padding:18px 20px;background:#fff;border:1px solid var(--line);border-radius:16px;margin-bottom:12px}
+.doc:hover{border-color:var(--green-500)}
+.doc b{color:var(--green-900)}
+.doc small{display:block;color:var(--muted)}
+/* Calculator */
+.calc{background:linear-gradient(135deg,var(--green-900),var(--green-800));color:#fff;border-radius:28px;padding:32px}
+.calc h3{color:#fff}
+.calc label{display:block;font-size:13px;font-weight:700;opacity:.9;margin:16px 0 6px}
+.calc input,.calc select{width:100%;padding:13px 14px;border-radius:12px;border:2px solid rgba(255,255,255,.25);background:rgba(255,255,255,.12);color:#fff;font-size:16px}
+.calc input::placeholder{color:rgba(255,255,255,.6)}
+.calc-result{background:#fff;color:var(--text);border-radius:18px;padding:20px;margin-top:20px}
+.calc-result b{font-size:28px;color:var(--green-900)}
+/* Gallery */
+.gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.g-item{border-radius:18px;overflow:hidden;border:1px solid var(--line);background:#fff;cursor:pointer;transition:.25s}
+.g-item:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.g-item .thumb{height:180px;display:grid;place-items:center;font-size:56px}
+.g-item p{padding:12px 14px;font-weight:700;color:var(--green-900);font-size:14px}
+.g-item span{display:block;padding:0 14px 14px;color:var(--muted);font-size:13px}
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:16px;margin-bottom:12px;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:none;border:none;padding:18px 20px;font-weight:800;font-size:16px;color:var(--green-900);cursor:pointer;display:flex;justify-content:space-between;gap:12px}
+.faq-a{display:none;padding:0 20px 18px;color:#4b5563}
+.faq-item.open .faq-a{display:block}
+.faq-item.open{border-color:var(--green-500)}
+/* Contacts */
+.contact-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:24px}
+.req-table{width:100%;border-collapse:collapse;background:#fff;border-radius:16px;overflow:hidden;border:1px solid var(--line)}
+.req-table td{padding:12px 16px;border-bottom:1px solid var(--line);font-size:14px}
+.req-table td:first-child{font-weight:700;color:var(--green-900);width:42%;background:var(--cream-2)}
+.form input,.form textarea,.form select{width:100%;padding:13px 14px;border:1px solid var(--line);border-radius:12px;font-size:15px;margin-bottom:12px;background:#fff}
+.form label{font-size:13px;font-weight:700;color:var(--green-900);display:block;margin-bottom:6px}
+.map-box{background:#eaf7ee;border:1px solid var(--line);border-radius:20px;padding:18px}
+footer{background:var(--green-900);color:#d8f3dc;padding:44px 0 28px;margin-top:20px}
+footer a{color:#fff;text-decoration:underline}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:28px}
+footer h4{color:#fff;margin-bottom:12px}
+footer li{list-style:none;margin-bottom:8px;font-size:14px;opacity:.9}
+.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%) translateY(20px);background:var(--green-900);color:#fff;padding:14px 22px;border-radius:999px;font-weight:700;opacity:0;pointer-events:none;transition:.3s;z-index:100;box-shadow:var(--shadow)}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.7);display:none;place-items:center;z-index:90;padding:20px}
+.modal.open{display:grid}
+.modal-box{background:#fff;border-radius:24px;max-width:640px;width:100%;padding:28px;text-align:center}
+.reveal{opacity:0;transform:translateY(18px);transition:.6s}
+.reveal.visible{opacity:1;transform:none}
+.notice{background:#fffbeb;border:1px solid #fde68a;border-radius:16px;padding:16px 18px;color:#92400e;font-size:14px}
+@media(max-width:900px){
+  .hero-grid,.grid-2,.contact-grid{grid-template-columns:1fr}
+  .grid-3,.grid-4,.gallery-grid{grid-template-columns:1fr 1fr}
+  .menu{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;flex-direction:column;align-items:stretch;padding:12px;border-bottom:1px solid var(--line)}
+  .menu.open{display:flex}
+  .burger{display:block}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media(max-width:560px){.grid-3,.grid-4,.gallery-grid{grid-template-columns:1fr} section{padding:52px 0}}
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="container">
+    <span>📍 392543, Тамбовская обл., Тамбовский район, п. Совхоза Комсомолец</span>
+    <span>📞 <a href="tel:+74752745291">8 (4752) 74-52-91</a> &nbsp;·&nbsp; Председатель: Кочетов Алексей Герасимович</span>
+  </div>
+</div>
+
+<header>
+  <div class="container nav">
+    <a class="logo" href="#home">
+      <div class="logo-badge">🌿</div>
+      <div class="logo-text"><strong>СНТ «Ветеран»</strong><span>Тамбовский район · с 2003 года</span></div>
+    </a>
+    <button class="burger" id="burger" aria-label="Меню">☰</button>
+    <nav class="menu" id="menu">
+      <a href="#home" class="active">Главная</a>
+      <a href="#about">О товариществе</a>
+      <a href="#news">Новости</a>
+      <a href="#board">Правление</a>
+      <a href="#docs">Документы</a>
+      <a href="#fees">Взносы</a>
+      <a href="#meetings">Собрания</a>
+      <a href="#gallery">Галерея</a>
+      <a href="#faq">Вопросы</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="home" style="padding-top:0">
+  <div class="container hero-grid">
+    <div>
+      <span class="tag">🌱 Садоводческое некоммерческое товарищество</span>
+      <h1>Ваш сад.<br>Ваша забота.<br><em>Наше сообщество.</em></h1>
+      <p class="lead">Официальный сайт СНТ «Ветеран» в Тамбовском районе. Здесь — новости товарищества, документы, размеры взносов, протоколы собраний и всё для удобной жизни на даче.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#fees">💳 Рассчитать взнос</a>
+        <a class="btn btn-outline" href="#docs">📄 Документы и устав</a>
+        <a class="btn btn-amber" href="#contacts">📞 Связаться с правлением</a>
+      </div>
+      <div class="hero-meta">
+        <div><b>500+</b><span>садоводов в товариществе</span></div>
+        <div><b>2003</b><span>год регистрации СНТ</span></div>
+        <div><b>392543</b><span>почтовый индекс</span></div>
+      </div>
+    </div>
+    <div class="hero-art">
+      <div class="scene">
+        <svg viewBox="0 0 520 360" role="img" aria-label="Сад в СНТ Ветеран">
+          <rect width="520" height="360" fill="#b7e4c7"/>
+          <circle cx="430" cy="70" r="42" fill="#fde68a"/>
+          <rect y="220" width="520" height="140" fill="#95d5b2"/>
+          <path d="M0 240 Q130 200 260 235 T520 230 V360 H0Z" fill="#74c69d"/>
+          <g>
+            <rect x="70" y="150" width="10" height="90" rx="4" fill="#7f5539"/>
+            <circle cx="75" cy="130" r="48" fill="#2d6a4f"/>
+            <circle cx="55" cy="150" r="8" fill="#e76f51"/><circle cx="95" cy="145" r="8" fill="#e76f51"/><circle cx="75" cy="115" r="8" fill="#e9c46a"/>
+          </g>
+          <g>
+            <rect x="250" y="165" width="10" height="80" rx="4" fill="#7f5539"/>
+            <circle cx="255" cy="145" r="42" fill="#40916c"/>
+            <circle cx="240" cy="160" r="7" fill="#e76f51"/><circle cx="270" cy="155" r="7" fill="#e76f51"/>
+          </g>
+          <g>
+            <rect x="380" y="155" width="10" height="85" rx="4" fill="#7f5539"/>
+            <circle cx="385" cy="135" r="46" fill="#2d6a4f"/>
+          </g>
+          <rect x="150" y="250" width="220" height="14" rx="7" fill="#d4a373"/>
+          <text x="260" y="262" text-anchor="middle" font-size="11" font-weight="700" fill="#7f5539">ДОРОГА К УЧАСТКАМ</text>
+          <g font-size="28"><text x="30" y="320">🌻</text><text x="110" y="330">🌷</text><text x="440" y="325">🍎</text><text x="480" y="300">🦋</text></g>
+        </svg>
+      </div>
+      <div class="hero-caption"><span>🌳 Зелёные улицы, ухоженные участки</span><span>п. Совхоза Комсомолец</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="tag">О товариществе</span>
+      <h2>СНТ «Ветеран» — место, где растёт урожай и дружба</h2>
+      <p>Садоводческое некоммерческое товарищество «Ветеран» объединяет садоводов Тамбовского района для совместного ведения хозяйства, благоустройства территории и решения общих вопросов.</p>
+    </div>
+    <div class="grid-4 reveal" style="margin-bottom:24px">
+      <div class="stat"><b>500+</b><span>членов товарищества</span></div>
+      <div class="stat"><b>2003</b><span>год регистрации</span></div>
+      <div class="stat"><b>15.04.2003</b><span>дата регистрации в ЕГРЮЛ</span></div>
+      <div class="stat"><b>Комсомолец</b><span>п. Совхоза Комсомолец</span></div>
+    </div>
+    <div class="grid-2">
+      <div class="card reveal">
+        <div class="icon">📜</div>
+        <h3>История и статус</h3>
+        <p>СНТ «Ветеран» зарегистрировано 15 апреля 2003 года в Межрайонной ИФНС России №1 по Тамбовской области. Полное наименование — Садоводческое некоммерческое товарищество «Ветеран». Основной вид деятельности — предоставление услуг в области растениеводства.</p>
+        <ul class="about-list">
+          <li><span><b>Юридический адрес:</b> 392543, Тамбовская обл., Тамбовский район, п. Совхоза Комсомолец</span></li>
+          <li><span><b>Председатель правления:</b> Кочетов Алексей Герасимович</span></li>
+          <li><span><b>Форма:</b> садоводческие, огороднические некоммерческие товарищества</span></li>
+        </ul>
+      </div>
+      <div class="card reveal">
+        <div class="icon">🎯</div>
+        <h3>Зачем создано товарищество</h3>
+        <p>СНТ помогает садоводам совместно управлять инфраструктурой, содержать дороги, обеспечивать электроэнергию и воду, организовывать вывоз мусора и представлять интересы членов перед органами власти.</p>
+        <ul class="about-list">
+          <li><span>Содержание дорог и территории общего пользования</span></li>
+          <li><span>Организация электроснабжения и водоснабжения</span></li>
+          <li><span>Благоустройство, покос, уборка и безопасность</span></li>
+          <li><span>Прозрачная отчётность и общие собрания</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="grid-3" style="margin-top:20px">
+      <div class="card reveal"><div class="icon">🚜</div><h3>Дороги и доступ</h3><p>Подъезд к участкам, содержание внутрипоселковых дорог, грейдирование и отсыпка в сезон. Вопросы проезда решаются правлением совместно с администрацией района.</p></div>
+      <div class="card reveal"><div class="icon">💡</div><h3>Электричество</h3><p>Учёт потребления, оплата по показаниям счётчиков, плановые отключения для ремонтных работ. Следите за объявлениями в разделе «Новости».</p></div>
+      <div class="card reveal"><div class="icon">🤝</div><h3>Сообщество</h3><p>Общие собрания, субботники, обмен опытом и соседская помощь. Вместе мы делаем СНТ уютным и безопасным.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- NEWS -->
+<section id="news" style="background:var(--sand)">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="tag">Новости и объявления</span>
+      <h2>Что нового в товариществе</h2>
+      <p>Актуальные объявления правления: отключения, ремонты, собрания и важные уведомления для садоводов.</p>
+    </div>
+    <div class="grid-3">
+      <article class="card news-card reveal">
+        <div style="display:flex;justify-content:space-between;align-items:center"><span class="news-date">27 ноября 2026</span><span class="badge badge-green">Собрание</span></div>
+        <h3>Подготовка к общему собранию 2027 года</h3>
+        <p>Правление готовит документы к очередному общему собранию. Предложения по повестке, смете и взносам можно направить председателю до 15 декабря.</p>
+        <a href="#meetings" style="margin-top:auto;font-weight:800;color:var(--green-800)">Подробнее →</a>
+      </article>
+      <article class="card news-card reveal">
+        <div style="display:flex;justify-content:space-between;align-items:center"><span class="news-date">20 ноября 2026</span><span class="badge badge-amber">Электричество</span></div>
+        <h3>Передача показаний счётчиков</h3>
+        <p>Напоминаем о необходимости передавать показания электросчётчиков до 25 числа каждого месяца. Непереданные показания оплачиваются по нормативу.</p>
+        <a href="#fees" style="margin-top:auto;font-weight:800;color:var(--green-800)">Как оплатить →</a>
+      </article>
+      <article class="card news-card reveal">
+        <div style="display:flex;justify-content:space-between;align-items:center"><span class="news-date">10 ноября 2026</span><span class="badge badge-red">Важно</span></div>
+        <h3>Зимняя консервация участков</h3>
+        <p>Просим садоводов проверить заборы, отключить воду в строениях и убрать с участков мусор. В зимний период объезд территории усиливается.</p>
+        <a href="#contacts" style="margin-top:auto;font-weight:800;color:var(--green-800)">Связаться →</a>
+      </article>
+    </div>
+    <div class="notice reveal" style="margin-top:20px">ℹ️ <b>Как получать новости:</b> следите за этим сайтом и информационными стендами в СНТ. Для срочных уведомлений правление использует телефонную связь по реестру членов товарищества.</div>
+  </div>
+</section>
+
+<!-- BOARD -->
+<section id="board">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="tag">Правление</span>
+      <h2>Кто управляет товариществом</h2>
+      <p>Управление осуществляет председатель правления и правление, избранные общим собранием членов СНТ в соответствии с Уставом и Федеральным законом № 217-ФЗ.</p>
+    </div>
+    <div class="grid-3">
+      <div class="card person reveal">
+        <div class="avatar">👨‍🌾</div>
+        <div class="role">Председатель правления</div>
+        <h3>Кочетов Алексей Герасимович</h3>
+        <p>Руководитель СНТ «Ветеран». Координирует работу правления, представляет товарищество в органах власти и организациях.</p>
+        <p style="margin-top:10px"><a class="btn btn-outline" href="tel:+74752745291">📞 8 (4752) 74-52-91</a></p>
+      </div>
+      <div class="card person reveal">
+        <div class="avatar" style="background:linear-gradient(135deg,#e9c46a,#e76f51)">🧾</div>
+        <div class="role">Бухгалтерия и взносы</div>
+        <h3>Казначей / Бухгалтер</h3>
+        <p>Приём взносов, сверка платежей, выдача справок об отсутствии задолженности, подготовка финансово-экономических документов к собранию.</p>
+        <p style="margin-top:10px;font-size:13px;color:var(--muted)">Уточняйте ФИО и часы приёма у председателя</p>
+      </div>
+      <div class="card person reveal">
+        <div class="avatar" style="background:linear-gradient(135deg,#95d5b2,#40916c)">📋</div>
+        <div class="role">Секретарь и ревизия</div>
+        <h3>Секретарь · Ревизионная комиссия</h3>
+        <p>Ведение протоколов собраний, реестра членов, проверка финансово-хозяйственной деятельности правления.</p>
+        <p style="margin-top:10px;font-size:13px;color:var(--muted)">Состав утверждается общим собранием</p>
+      </div>
+    </div>
+    <div class="card reveal" style="margin-top:20px">
+      <h3>Как обратиться в правление</h3>
+      <p>Позвоните по телефону <b>8 (4752) 74-52-91</b> или оставьте сообщение через форму в разделе «Контакты». Для официальных обращений подготовьте: ФИО, номер участка, суть вопроса и контактный телефон. Ответы по взносам и справкам — после сверки с реестром.</p>
+    </div>
+  </div>
+</section>
+
+<!-- DOCS -->
+<section id="docs" style="background:var(--cream-2)">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="tag">Документы</span>
+      <h2>Устав, протоколы и сметы</h2>
+      <p>Основные документы СНТ «Ветеран». Актуальные версии утверждаются общим собранием членов товарищества.</p>
+    </div>
+    <div class="grid-2">
+      <div>
+        <div class="doc reveal"><div><b>Устав СНТ «Ветеран»</b><small>Действующая редакция · PDF</small></div><a class="btn btn-primary" href="#" onclick="showToast('Документ будет добавлен правлением — запросите копию у председателя');return false;">Скачать</a></div>
+        <div class="doc reveal"><div><b>Положение о взносах и платежах</b><small>Членские и целевые взносы · PDF</small></div><a class="btn btn-primary" href="#" onclick="showToast('Документ будет добавлен правлением');return false;">Скачать</a></div>
+        <div class="doc reveal"><div><b>Протокол общего собрания 2025</b><small>Решения, смета, размер взносов</small></div><a class="btn btn-outline" href="#" onclick="showToast('Протокол будет добавлен правлением');return false;">Открыть</a></div>
+        <div class="doc reveal"><div><b>Протокол общего собрания 2024</b><small>Архив</small></div><a class="btn btn-outline" href="#" onclick="showToast('Архив будет добавлен правлением');return false;">Открыть</a></div>
+      </div>
+      <div>
+        <div class="doc reveal"><div><b>Приходно-расходная смета 2026–2027</b><small>Финансово-экономическое обоснование</small></div><a class="btn btn-primary" href="#" onclick="showToast('Смета будет добавлена правлением');return false;">Скачать</a></div>
+        <div class="doc reveal"><div><b>Реестр членов — порядок вступления</b><small>Как стать членом СНТ, какие документы нужны</small></div><a class="btn btn-outline" href="#faq">Читать FAQ</a></div>
+        <div class="doc reveal"><div><b>Правила пожарной безопасности</b><small>Памятка для садоводов</small></div><a class="btn btn-outline" href="#" onclick="showToast('Памятка будет добавлена правлением');return false;">Скачать</a></div>
+        <div class="doc reveal"><div><b>Реквизиты для оплаты</b><small>ИНН, ОГРН, КПП, банк</small></div><a class="btn btn-amber" href="#contacts">Смотреть</a></div>
+      </div>
+    </div>
+    <div class="notice reveal" style="margin-top:16px">📌 Кнопки «Скачать» — заглушки для демонстрации. Правление разместит здесь реальные PDF-файлы. Если нужен документ срочно — позвоните: <b>8 (4752) 74-52-91</b>.</div>
+  </div>
+</section>
+
+<!-- FEES -->
+<section id="fees">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="tag">Взносы и оплата</span>
+      <h2>Рассчитайте ваш взнос</h2>
+      <p>Введите площадь участка — калькулятор покажет ориентировочный размер взноса. Точный размер утверждается общим собранием и зависит от сметы на год.</p>
+    </div>
+    <div class="grid-2">
+      <div class="calc reveal">
+        <h3>🧮 Калькулятор взноса</h3>
+        <label for="area">Площадь участка, соток</label>
+        <input id="area" type="number" min="1" max="100" value="10" placeholder="Например, 10">
+        <label for="memberType">Статус плательщика</label>
+        <select id="memberType">
+          <option value="member">Член СНТ</option>
+          <option value="nonmember">Не член СНТ (плата за пользование общим имуществом)</option>
+        </select>
+        <label for="rate">Ставка членского взноса, ₽ / сотка в год (пример)</label>
+        <input id="rate" type="number" min="0" value="300">
+        <label for="target">Целевой взнос, ₽ в год (пример)</label>
+        <input id="target" type="number" min="0" value="2000">
+        <div class="calc-result">
+          <span style="font-size:13px;color:var(--muted);font-weight:700">ИТОГО К ОПЛАТЕ В ГОД (ориентировочно)</span><br>
+          <b id="calcTotal">5 000 ₽</b>
+          <p id="calcDetail" style="font-size:14px;color:#4b5563;margin-top:6px">10 соток × 300 ₽ + целевой 2 000 ₽</p>
+          <p style="font-size:13px;color:var(--muted);margin-top:8px">⚠️ Пример расчёта. Актуальные ставки — в протоколе собрания и у бухгалтерии.</p>
+        </div>
+      </div>
+      <div>
+        <div class="card reveal" style="margin-bottom:16px">
+          <div class="icon">💳</div><h3>Как оплатить</h3>
+          <p>1) Уточните сумму и реквизиты у правления.<br>2) Оплатите по реквизитам СНТ с указанием: ФИО, номер участка, период.<br>3) Сохраните чек и при необходимости предъявите бухгалтерии для сверки.</p>
+        </div>
+        <div class="card reveal">
+          <div class="icon">🧾</div><h3>Что входит во взносы</h3>
+          <p>Содержание дорог, освещение, уборка территории, охрана, ремонт электросетей, вывоз мусора, административные расходы и целевые работы, утверждённые собранием.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MEETINGS -->
+<section id="meetings" style="background:var(--sand)">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="tag">Собрания</span>
+      <h2>Общие собрания членов СНТ</h2>
+      <p>Высший орган управления — общее собрание. Здесь публикуются уведомления, повестка и итоги.</p>
+    </div>
+    <div class="grid-2">
+      <div class="card reveal">
+        <span class="badge badge-green">Ближайшее</span>
+        <h3 style="margin-top:10px">Очередное общее собрание — 2027 год</h3>
+        <p><b>Дата и время:</b> уточняются правлением (обычно весна).<br><b>Место:</b> п. Совхоза Комсомолец, территория СНТ / место, указанное в уведомлении.<br><b>Повестка:</b> отчёт правления, смета, размер взносов, выборы органов управления.</p>
+        <p style="margin-top:12px">Предложения в повестку направляйте председателю заранее.</p>
+      </div>
+      <div class="card reveal">
+        <h3>Архив собраний</h3>
+        <p>• Собрание 2025 — протоколы и смета в разделе «Документы»<br>• Собрание 2024 — архив<br>• Собрание 2023 — архив</p>
+        <p style="margin-top:10px;color:var(--muted);font-size:14px">Для участия при себе иметь паспорт и документы на участок. Доверенность — по Уставу СНТ.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="tag">Галерея</span>
+      <h2>Жизнь в СНТ «Ветеран»</h2>
+      <p>Сад, урожай, соседи и природа Тамбовского района. Нажмите на фото, чтобы увеличить.</p>
+    </div>
+    <div class="gallery-grid">
+      <div class="g-item reveal" data-title="Весенний сад" data-desc="Первые цветы и пробуждение участков после зимы.">
+        <div class="thumb" style="background:linear-gradient(135deg,#d8f3dc,#b7e4c7)">🌸</div><p>Весенний сад</p><span>Апрель — май</span>
+      </div>
+      <div class="g-item reveal" data-title="Урожай яблок" data-desc="Сортовые яблони — гордость многих участков.">
+        <div class="thumb" style="background:linear-gradient(135deg,#fef3c7,#fde68a)">🍎</div><p>Урожай яблок</p><span>Август — сентябрь</span>
+      </div>
+      <div class="g-item reveal" data-title="Дорожки и аллеи" data-desc="Ухоженные проезды внутри товарищества.">
+        <div class="thumb" style="background:linear-gradient(135deg,#e0f2fe,#bae6fd)">🚶</div><p>Дорожки и аллеи</p><span>Лето</span>
+      </div>
+      <div class="g-item reveal" data-title="Субботник" data-desc="Совместная уборка и благоустройство территории.">
+        <div class="thumb" style="background:linear-gradient(135deg,#ffedd5,#fed7aa)">🤝</div><p>Субботник</p><span>Весна</span>
+      </div>
+      <div class="g-item reveal" data-title="Закат над полями" data-desc="Тишина и простор за пределами СНТ.">
+        <div class="thumb" style="background:linear-gradient(135deg,#fce7f3,#fbcfe8)">🌇</div><p>Закат над полями</p><span>Вечер</span>
+      </div>
+      <div class="g-item reveal" data-title="Зимний СНТ" data-desc="Снег, тишина и зимний покой участков.">
+        <div class="thumb" style="background:linear-gradient(135deg,#f1f5f9,#e2e8f0)">❄️</div><p>Зимний СНТ</p><span>Декабрь — февраль</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" style="background:var(--cream-2)">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="tag">Вопрос — ответ</span>
+      <h2>Частые вопросы садоводов</h2>
+      <p>Нажмите на вопрос, чтобы раскрыть ответ.</p>
+    </div>
+    <div class="faq-item reveal"><button class="faq-q">Как стать членом СНТ «Ветеран»? <span>+</span></button><div class="faq-a">Подайте заявление председателю, приложите копию паспорта и документы на участок. Вопрос рассматривается правлением и общим собранием в соответствии с Уставом и ФЗ-217. После вступления вас внесут в реестр членов.</div></div>
+    <div class="faq-item reveal"><button class="faq-q">Как узнать размер моего взноса? <span>+</span></button><div class="faq-a">Размер зависит от площади участка и утверждённой сметы. Используйте калькулятор выше для ориентира и уточните точную сумму у бухгалтерии: 8 (4752) 74-52-91.</div></div>
+    <div class="faq-item reveal"><button class="faq-q">Как оплатить взнос и электроэнергию? <span>+</span></button><div class="faq-a">По реквизитам СНТ с указанием ФИО, номера участка и периода. Сохраните чек. Показания счётчиков передавайте до 25 числа.</div></div>
+    <div class="faq-item reveal"><button class="faq-q">Что делать при отключении электричества? <span>+</span></button><div class="faq-a">Проверьте объявления в разделе «Новости». При аварийном отключении сообщите председателю. Плановые отключения проводятся для ремонтных работ с предварительным уведомлением.</div></div>
+    <div class="faq-item reveal"><button class="faq-q">Можно ли построить дом на участке? <span>+</span></button><div class="faq-a">Строительство регулируется градостроительными нормами, Уставом СНТ и законодательством РФ. Перед началом работ проконсультируйтесь в администрации Тамбовского района и правлении СНТ.</div></div>
+    <div class="faq-item reveal"><button class="faq-q">Как получить справку об отсутствии задолженности? <span>+</span></button><div class="faq-a">Обратитесь к бухгалтерии с паспортом и документами на участок. Справка выдаётся после сверки платежей.</div></div>
+  </div>
+</section>
+
+<!-- CONTACTS -->
+<section id="contacts">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="tag">Контакты</span>
+      <h2>Свяжитесь с правлением</h2>
+      <p>Адрес, телефон и реквизиты СНТ «Ветеран» для оплаты и официальных обращений.</p>
+    </div>
+    <div class="contact-grid">
+      <div>
+        <div class="card reveal" style="margin-bottom:16px">
+          <h3>📍 Адрес, телефон и почта</h3>
+          <p><b>392543, Тамбовская область, Тамбовский район, п. Совхоза Комсомолец</b><br>📞 <a href="tel:+74752745291" style="color:var(--green-800);font-weight:800">8 (4752) 74-52-91</a><br>📧 <a href="/cdn-cgi/l/email-protection#493a273d673f2c3d2c3b28277f71673d28242b263f0924282025673b3c" style="color:var(--green-800);font-weight:800"><span class="__cf_email__" data-cfemail="33405d471d4556475641525d050b1d47525e515c45735e525a5f1d4146">[email&#160;protected]</span></a><br>👨‍🌾 Председатель: <b>Кочетов Алексей Герасимович</b></p>
+        </div>
+        <table class="req-table reveal">
+          <tr><td>Полное наименование</td><td>Садоводческое некоммерческое товарищество «Ветеран»</td></tr>
+          <tr><td>ИНН</td><td>6820004204</td></tr>
+          <tr><td>ОГРН</td><td>1036841124220</td></tr>
+          <tr><td>КПП</td><td>682001001</td></tr>
+          <tr><td>ОКПО</td><td>44518347</td></tr>
+          <tr><td>Дата регистрации</td><td>15.04.2003</td></tr>
+          <tr><td>Регистратор</td><td>Межрайонная ИФНС России №1 по Тамбовской области</td></tr>
+          <tr><td>Основной вид деятельности</td><td>Предоставление услуг в области растениеводства</td></tr>
+          <tr><td>Email правления</td><td><a href="/cdn-cgi/l/email-protection#c9baa7bde7bfacbdacbba8a7fff1e7bda8a4aba6bf89a4a8a0a5e7bbbc" style="color:var(--green-800);font-weight:700"><span class="__cf_email__" data-cfemail="e3908d97cd9586978691828dd5dbcd97828e818c95a38e828a8fcd9196">[email&#160;protected]</span></a></td></tr>
+        </table>
+        <div class="map-box reveal" style="margin-top:16px">
+          <b>🗺️ Как добраться</b>
+          <p style="font-size:14px;color:#4b5563;margin-top:6px">Посёлок Совхоза Комсомолец, Тамбовский район. Точную схему проезда и расположение въезда уточняйте у председателя при первом визите.</p>
+          <svg viewBox="0 0 520 180" style="margin-top:12px;border-radius:12px;background:#fff">
+            <rect width="520" height="180" fill="#eaf7ee"/>
+            <path d="M0 120 Q130 90 260 115 T520 105" stroke="#95d5b2" stroke-width="18" fill="none"/>
+            <path d="M0 120 Q130 90 260 115 T520 105" stroke="#fff" stroke-width="3" stroke-dasharray="12 10" fill="none"/>
+            <circle cx="260" cy="115" r="18" fill="#e76f51"/><text x="260" y="121" text-anchor="middle" fill="#fff" font-weight="800">📍</text>
+            <text x="260" y="155" text-anchor="middle" font-weight="800" fill="#1b4332">СНТ «Ветеран»</text>
+            <text x="60" y="60" font-size="13" fill="#6b7280">п. Совхоза Комсомолец</text>
+            <text x="380" y="55" font-size="13" fill="#6b7280">Тамбовский район</text>
+          </svg>
+        </div>
+      </div>
+      <div class="card form reveal">
+        <h3>✉️ Написать правлению</h3>
+        <p style="margin-bottom:14px">Заполните форму — письмо придёт на почту правления. Для срочных вопросов звоните: <b>8 (4752) 74-52-91</b>.</p>
+        <form id="contactForm" action="https://formsubmit.co/snt.veteran68.tambov@mail.ru" method="POST">
+          <input type="hidden" name="_subject" value="Новое обращение с сайта СНТ «Ветеран»">
+          <input type="hidden" name="_template" value="table">
+          <label for="fio">Ваше ФИО *</label>
+          <input id="fio" name="ФИО" required placeholder="Иванов Иван Иванович" autocomplete="name">
+          <label for="phone">Телефон *</label>
+          <input id="phone" name="Телефон" type="tel" required placeholder="+7 (___) ___-__-__" autocomplete="tel" inputmode="tel">
+          <label for="msg">Сообщение *</label>
+          <textarea id="msg" name="Сообщение" rows="4" required placeholder="Опишите ваш вопрос..."></textarea>
+          <button class="btn btn-primary" type="submit" id="submitBtn" style="width:100%;justify-content:center">Отправить сообщение</button>
+          <div id="formStatus" style="margin-top:12px;font-size:14px;text-align:center;min-height:20px"></div>
+          <p style="font-size:12px;color:var(--muted);margin-top:10px;text-align:center">Нажимая кнопку, вы соглашаетесь с обработкой персональных данных. </p>
+        </form>
+        <div class="notice" style="margin-top:14px;font-size:13px">📧 <b>Email правления:</b> <a href="/cdn-cgi/l/email-protection#a4d7cad08ad2c1d0c1d6c5ca929c8ad0c5c9c6cbd2e4c9c5cdc88ad6d1" style="font-weight:800"><span class="__cf_email__" data-cfemail="abd8c5df85ddcedfced9cac59d9385dfcac6c9c4ddebc6cac2c785d9de">[email&#160;protected]</span></a><br>Для работы формы необходимо подтвердить адрес в письме от FormSubmit.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container footer-grid">
+    <div>
+      <h4>🌿 СНТ «Ветеран»</h4>
+      <p style="font-size:14px;opacity:.9">Садоводческое некоммерческое товарищество «Ветеран». Тамбовский район, п. Совхоза Комсомолец. Вместе выращиваем урожай и заботу друг о друге.</p>
+    </div>
+    <div>
+      <h4>Разделы</h4>
+      <ul><li><a href="#about">О товариществе</a></li><li><a href="#docs">Документы</a></li><li><a href="#fees">Взносы и оплата</a></li><li><a href="#meetings">Собрания</a></li><li><a href="#gallery">Галерея</a></li></ul>
+    </div>
+    <div>
+      <h4>Контакты</h4>
+      <ul><li>392543, Тамбовский район,<br>п. Совхоза Комсомолец</li><li>📞 8 (4752) 74-52-91</li><li>📧 <a href="/cdn-cgi/l/email-protection#5f2c312b71293a2b3a2d3e316967712b3e323d30291f323e3633712d2a"><span class="__cf_email__" data-cfemail="e1928f95cf9784958493808fd7d9cf95808c838e97a18c80888dcf9394">[email&#160;protected]</span></a></li><li>Председатель: Кочетов Алексей Герасимович</li><li>ИНН 6820004204 · ОГРН 1036841124220</li></ul>
+    </div>
+  </div>
+  <div class="container" style="margin-top:28px;padding-top:18px;border-top:1px solid rgba(255,255,255,.2);font-size:13px;opacity:.8;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px">
+    <span>© 2026 СНТ «Ветеран». Все права защищены.</span><span>Сделано для садоводов Тамбовского района 🌱</span>
+  </div>
+</footer>
+
+<div class="modal" id="modal"><div class="modal-box"><div id="modalIcon" style="font-size:64px">🌸</div><h3 id="modalTitle" style="margin:12px 0;color:var(--green-900)"></h3><p id="modalDesc" style="color:#4b5563"></p><button class="btn btn-primary" style="margin-top:18px" onclick="closeModal()">Закрыть</button></div></div>
+<div class="toast" id="toast"></div>
+
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+const burger=document.getElementById('burger'),menu=document.getElementById('menu');
+burger.addEventListener('click',()=>menu.classList.toggle('open'));
+menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>menu.classList.remove('open')));
+
+// Reveal on scroll
+const obs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('visible')}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));
+
+// Calculator
+function fmt(n){return n.toLocaleString('ru-RU')+' ₽'}
+function calc(){
+  const area=Math.max(0,parseFloat(document.getElementById('area').value)||0);
+  const rate=Math.max(0,parseFloat(document.getElementById('rate').value)||0);
+  const target=Math.max(0,parseFloat(document.getElementById('target').value)||0);
+  const type=document.getElementById('memberType').value;
+  let total=area*rate+target;
+  if(type==='nonmember') total=Math.round(total*1.0); // плата равна взносу по решению собрания
+  document.getElementById('calcTotal').textContent=fmt(total);
+  document.getElementById('calcDetail').textContent=area+' соток × '+rate+' ₽ + целевой '+target+' ₽'+(type==='nonmember'?' · плата за пользование общим имуществом':'');
+}
+['area','rate','target','memberType'].forEach(id=>document.getElementById(id).addEventListener('input',calc));
+calc();
+
+// FAQ
+document.querySelectorAll('.faq-item').forEach(item=>{
+  const q=item.querySelector('.faq-q');
+  q.addEventListener('click',()=>{
+    const open=item.classList.contains('open');
+    document.querySelectorAll('.faq-item').forEach(i=>{i.classList.remove('open');i.querySelector('.faq-q span').textContent='+'});
+    if(!open){item.classList.add('open');q.querySelector('span').textContent='−'}
+  });
+});
+
+// Gallery modal
+const modal=document.getElementById('modal');
+document.querySelectorAll('.g-item').forEach(g=>g.addEventListener('click',()=>{
+  document.getElementById('modalTitle').textContent=g.dataset.title;
+  document.getElementById('modalDesc').textContent=g.dataset.desc;
+  document.getElementById('modalIcon').textContent=g.querySelector('.thumb').textContent.trim();
+  modal.classList.add('open');
+}));
+function closeModal(){modal.classList.remove('open')}
+modal.addEventListener('click',e=>{if(e.target===modal)closeModal()});
+
+// Toast
+function showToast(msg){
+  const t=document.getElementById('toast');t.textContent=msg;t.classList.add('show');
+  setTimeout(()=>t.classList.remove('show'),3200);
+}
+
+// Форма отправляется напрямую через FormSubmit стандартным POST-запросом.
+
+// Active nav on scroll
+const sections=[...document.querySelectorAll('section[id]')];
+window.addEventListener('scroll',()=>{
+  let cur='home';
+  sections.forEach(s=>{if(window.scrollY>=s.offsetTop-140)cur=s.id});
+  menu.querySelectorAll('a').forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+cur));
+});
+</script>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a60ff32b7b82690a',t:'MTc5NTc3MDEwMw=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a60ff32b7b82690a',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"1954b47c125f43f8b4338b3c4f804e4f","spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>
